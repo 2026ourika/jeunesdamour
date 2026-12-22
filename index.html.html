@@ -1,0 +1,748 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نادي شباب المحبة — المنصة الخيرية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97707',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#9B2F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2410C',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#0051AF',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0069DE',
+        'light-on-tertiary-container': '#ECF0FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#1F1B17',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#E2D8D2',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF2EB',
+        'light-surface-container': '#F6ECE6',
+        'light-surface-container-high': '#F0E6E0',
+        'light-surface-container-highest': '#EAE1DA',
+        'light-on-surface': '#1F1B17',
+        'light-surface-variant': '#FFDBD0',
+        'light-on-surface-variant': '#59413A',
+        'light-outline': '#8D7168',
+        'light-outline-variant': '#E1BFB5',
+        'light-inverse-surface': '#342F2B',
+        'light-inverse-on-surface': '#F9EFE8',
+        'light-inverse-primary': '#FFB59D',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#C2410C',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#ADC6FF',
+        'dark-on-tertiary': '#002E69',
+        'dark-tertiary-container': '#0069DE',
+        'dark-on-tertiary-container': '#ECF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130F',
+        'dark-on-background': '#EAE1DA',
+        'dark-surface': '#17130F',
+        'dark-surface-dim': '#17130F',
+        'dark-surface-bright': '#3E3834',
+        'dark-surface-container-lowest': '#110D0A',
+        'dark-surface-container-low': '#1F1B17',
+        'dark-surface-container': '#231F1B',
+        'dark-surface-container-high': '#2E2925',
+        'dark-surface-container-highest': '#393430',
+        'dark-on-surface': '#EAE1DA',
+        'dark-surface-variant': '#59413A',
+        'dark-on-surface-variant': '#E1BFB5',
+        'dark-outline': '#A88A81',
+        'dark-outline-variant': '#59413A',
+        'dark-inverse-surface': '#EAE1DA',
+        'dark-inverse-on-surface': '#342F2B',
+        'dark-inverse-primary': '#AC3400',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Kufi Arabic"', 'sans-serif'],
+        'headline': ['"Noto Kufi Arabic"', 'sans-serif'],
+        'title': ['"Noto Kufi Arabic"', 'sans-serif'],
+        'body': ['"Noto Sans Arabic"', 'sans-serif'],
+        'label': ['"Noto Sans Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '58px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'progress-fill': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'progress-fill': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'progress-fill': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Header Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+        <!-- Brand Mark: Hand holding a heart + نادي شباب المحبة -->
+        <a href="#campaign" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-lg">
+          <div class="w-11 h-11 rounded-lg bg-light-surface-variant flex items-center justify-center shrink-0">
+            <svg class="w-7 h-7 text-light-primary" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Heart -->
+              <path d="M16 18.2C16 18.2 10.2 14.4 10.2 10.3C10.2 8.4 11.7 7 13.5 7C14.6 7 15.5 7.5 16 8.3C16.5 7.5 17.4 7 18.5 7C20.3 7 21.8 8.4 21.8 10.3C21.8 14.4 16 18.2 16 18.2Z" fill="#C2410C"></path>
+              <!-- Caring Hand -->
+              <path d="M6.5 21.5C6.5 20.4 7.4 19.5 8.5 19.5H13.5C14.6 19.5 15.6 20.1 16.2 21H19.8C20.9 21 21.8 21.9 21.8 23C21.8 23.4 21.6 23.8 21.3 24.1L24.2 22.3C25.1 21.7 26.3 22 26.9 22.9C27.5 23.8 27.2 25 26.3 25.6L19.6 29.4C18.8 29.8 17.9 30 17 30H9.5C7.8 30 6.5 28.7 6.5 27V21.5Z" fill="#9B2F00"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display text-title-lg text-light-on-surface" data-design-text-token="title-lg">نادي شباب المحبة</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">منصة العطاء والشفافية المجتمعية</span>
+          </div>
+        </a>
+
+        <!-- Navigation -->
+        <nav aria-label="التنقل الرئيسي" class="flex flex-wrap items-center gap-2 sm:gap-6">
+          <a href="#campaign" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1" data-design-text-token="label-lg">الحملة الحالية</a>
+          <a href="#stats" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-1 transition-colors duration-state-change" data-design-text-token="label-lg">الإحصائيات</a>
+          <a href="#archive" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-1 transition-colors duration-state-change" data-design-text-token="label-lg">أرشيف المشاريع</a>
+          <a href="../admin-dashboard/AdminDashboard.html" class="inline-flex items-center gap-2 rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 font-label text-label-md text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-md">لوحة المشرف</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Section 1: Current Campaign Showcase (الحملة الحالية) -->
+      <section id="campaign" class="max-w-7xl mx-auto px-6 py-12">
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <!-- Campaign Details -->
+          <div class="lg:col-span-7 p-8 lg:p-12 flex flex-col justify-between gap-8">
+            <div class="flex flex-col gap-4">
+              <div class="inline-flex items-center gap-2 self-start rounded-full bg-light-surface-variant px-4 py-1.5">
+                <span class="material-symbols-outlined text-label-lg text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">الحملة الحالية • شتاء ٢٠٢٦</span>
+              </div>
+
+              <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                حملة دفء الشتاء وتجهيز المدارس
+              </h1>
+
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+                نسعى معكم لتوفير مستلزمات التدفئة والملابس الشتوية والحقائب المدرسية لـ ٣٠٠ أسرة محتاجة قبل ذروة البرد. كل مساهمة تُوثَّق وتصل لمستحقيها بشفافية كاملة.
+              </p>
+            </div>
+
+            <!-- Live Progress & CTA -->
+            <div class="flex flex-col gap-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6">
+              <div class="flex flex-wrap items-center justify-between gap-4">
+                <div class="flex items-center gap-2">
+                  <span id="campaign-collected" class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">117,000 د.م</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">من أصل ١٥٠,٠٠٠ د.م</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span id="campaign-percent" class="inline-flex items-center rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-md tabular-nums" data-design-text-token="label-md">78% منجز</span>
+                  <span id="campaign-remaining-percent" class="inline-flex items-center rounded-full bg-warning-container text-on-warning-container px-3 py-1 font-label text-label-md tabular-nums" data-design-text-token="label-md">22% متبقية (33,000 د.م)</span>
+                </div>
+              </div>
+
+              <!-- Progress Bar -->
+              <div class="w-full h-3.5 rounded-full bg-light-surface-container-high overflow-hidden" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="نسبة إنجاز الحملة الحالية">
+                <div id="campaign-progress-bar" class="h-full rounded-full bg-light-primary transition-colors duration-progress-fill" style="width: 78%;"></div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
+                <div class="flex items-center gap-4 text-light-on-surface-variant">
+                  <span class="inline-flex items-center gap-1.5 font-body text-body-md" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">group</span>
+                    <span class="tabular-nums">412 مساهماً</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1.5 font-body text-body-md" data-design-text-token="body-md">
+                    <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">schedule</span>
+                    <span class="tabular-nums">متبقي 14 يوماً</span>
+                  </span>
+                </div>
+
+                <!-- COMPONENT: button-primary (Direct WhatsApp Contribution Link) -->
+                <a href="https://wa.me/212660379852?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9%20%D9%81%D9%8A%20%D8%AD%D9%85%D9%84%D8%A9%20%D8%AF%D9%81%D8%A1%20%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1%20-%20%D9%86%D8%A7%D8%AF%D9%8A%20%D8%B4%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%85%D8%AD%D8%A8%D8%A9" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-8 py-3.5 font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">أرغب بالمساهمة</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Campaign Image -->
+          <div class="lg:col-span-5 relative min-h-[320px] lg:min-h-full bg-light-surface-container">
+            <img src="images/image_1.png" alt="متطوعو نادي شباب المحبة يجهزون طرود حملة دفء الشتاء" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: General Statistics (إحصائيات عامة للمبالغ المجموعة) -->
+      <section id="stats" class="max-w-7xl mx-auto px-6 py-8">
+        <div class="flex flex-col gap-2 mb-6">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">إحصائيات العطاء والأثر العام</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">أرقام حقيقية ومحدثة تعكس ثقة مجتمعنا وتكافلهم منذ تأسيس النادي.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <!-- Stat 1 -->
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col justify-between gap-4 h-full">
+            <div class="flex items-center justify-between gap-3">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">إجمالي المبالغ المجموعة</span>
+              <span class="w-10 h-10 rounded-full bg-light-surface-variant flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">payments</span>
+              </span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span id="stat-total-raised" class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">1,482,500 د.م</span>
+              <span class="font-body text-label-sm text-success" data-design-text-token="label-sm">وصلت بالكامل لمستحقيها</span>
+            </div>
+          </article>
+
+          <!-- Stat 2 -->
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col justify-between gap-4 h-full">
+            <div class="flex items-center justify-between gap-3">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">المبادرات المنجزة</span>
+              <span class="w-10 h-10 rounded-full bg-warning-container flex items-center justify-center text-on-warning-container">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">task_alt</span>
+              </span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">24 مبادرة</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">في الإغاثة والتعليم والإسكان</span>
+            </div>
+          </article>
+
+          <!-- Stat 3 -->
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col justify-between gap-4 h-full">
+            <div class="flex items-center justify-between gap-3">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">الأسر المستفيدة</span>
+              <span class="w-10 h-10 rounded-full bg-light-surface-variant flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">family_restroom</span>
+              </span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">3,840 أسرة</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">بدعم مباشر وميداني</span>
+            </div>
+          </article>
+
+          <!-- Stat 4 -->
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col justify-between gap-4 h-full">
+            <div class="flex items-center justify-between gap-3">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">نسبة الشفافية والتوثيق</span>
+              <span class="w-10 h-10 rounded-full bg-success-container flex items-center justify-center text-on-success-container">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified</span>
+              </span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-headline text-headline-lg text-success tabular-nums" data-design-text-token="headline-lg">100%</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">صور وفواتير موثقة بالأرشيف</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Past Projects Archive & Photos for Transparency (الأرشيف وصور المشاريع السابقة) -->
+      <section id="archive" class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+          <div class="flex flex-col gap-2">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">أرشيف المشاريع السابقة والشفافية</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              نشارككم توثيقاً مصوراً وتفاصيل المبالغ المصروفة لكل مشروع أنجزناه معاً، تأكيداً على الأمانة والشفافية.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-success-container text-on-success-container px-4 py-1.5 font-label text-label-md" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">fact_check</span>
+              <span>سجل موثق بالكامل</span>
+            </span>
+            <button id="open-upload-result-btn" type="button" class="inline-flex items-center gap-2 rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-1.5 font-label text-label-md text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">add_a_photo</span>
+              <span data-design-text-token="label-md">رفع صور النتائج</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="archive-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <!-- Archive Card 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+            <div class="relative h-52 bg-light-surface-container">
+              <img id="archive-img-0" src="images/image_2.png" alt="قافلة السلال الغذائية للأسر المتعففة" class="w-full h-full object-cover">
+              <span class="absolute top-3 right-3 rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">مكتملة 100%</span>
+            </div>
+            <div class="p-6 flex flex-col justify-between flex-1 gap-4">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">أكتوبر ٢٠٢٦ • إغاثة غذائية</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">قافلة السلال الغذائية</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  تم تجهيز وتوزيع ٤٥٠ سلة غذائية متكاملة للأسر المتعففة في الأحياء الشرقية بمشاركة ٣٥ متطوعاً.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">180,000 د.م</span>
+                  <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">450 أسرة مستفيدة</span>
+                </div>
+                <button type="button" data-open-gallery="0" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 font-label text-label-sm text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">photo_library</span>
+                  <span data-design-text-token="label-sm">عرض صور النتائج (<span class="gallery-count-0 tabular-nums">1</span>)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Archive Card 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+            <div class="relative h-52 bg-light-surface-container">
+              <img id="archive-img-1" src="images/image_3.png" alt="مشروع ترميم منازل الأسر المتعففة" class="w-full h-full object-cover">
+              <span class="absolute top-3 right-3 rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">مكتملة 100%</span>
+            </div>
+            <div class="p-6 flex flex-col justify-between flex-1 gap-4">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">أغسطس ٢٠٢٦ • إسكان كريم</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">ترميم منازل الأسر المتعففة</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  إعادة تأهيل وصيانة السباكة والكهرباء والدهانات لـ ٢٨ منزلاً لتوفير بيئة سكنية آمنة وكريمة.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">320,000 د.م</span>
+                  <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">28 منزلاً مرمماً</span>
+                </div>
+                <button type="button" data-open-gallery="1" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 font-label text-label-sm text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">photo_library</span>
+                  <span data-design-text-token="label-sm">عرض صور النتائج (<span class="gallery-count-1 tabular-nums">1</span>)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Archive Card 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+            <div class="relative h-52 bg-light-surface-container">
+              <img id="archive-img-2" src="images/image_4.png" alt="تجهيز الحقائب المدرسية للأيتام" class="w-full h-full object-cover">
+              <span class="absolute top-3 right-3 rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">مكتملة 100%</span>
+            </div>
+            <div class="p-6 flex flex-col justify-between flex-1 gap-4">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">سبتمبر ٢٠٢٦ • دعم التعليم</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">تجهيز الحقائب المدرسية للأيتام</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  تأمين الحقائب والقرطاسية والزي المدرسي لـ ٦٠٠ طالب وطالبة مع بداية العام الدراسي الجديد.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">95,000 د.م</span>
+                  <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">600 طالب مستفيد</span>
+                </div>
+                <button type="button" data-open-gallery="2" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 font-label text-label-sm text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">photo_library</span>
+                  <span data-design-text-token="label-sm">عرض صور النتائج (<span class="gallery-count-2 tabular-nums">1</span>)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-8">
+      <div class="max-w-7xl mx-auto px-6 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-2">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">نادي شباب المحبة</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">— مبادرة شبابية للعطاء والشفافية</span>
+        </div>
+        <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">جميع التبرعات موثقة وتُدار بإشراف لجنة الشفافية © ٢٠٢٦</p>
+      </div>
+    </footer>
+
+    <!-- Interactive Donation Modal -->
+    <div id="donate-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-light-on-surface/50">
+      <div class="w-full max-w-md rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-5" role="dialog" aria-modal="true" aria-labelledby="donate-modal-title">
+        <div class="flex items-center justify-between gap-4">
+          <h3 id="donate-modal-title" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">المساهمة في حملة دفء الشتاء</h3>
+          <button id="close-donate-btn" type="button" aria-label="إغلاق" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">اختر مبلغ المساهمة الذي يناسبك لدعم الأسر المستحقة:</p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          <button type="button" data-amount="50" class="preset-amount rounded-full border border-light-outline-variant bg-light-surface-container-low py-2 font-label text-label-md text-light-on-surface hover:bg-light-surface-variant tabular-nums">50 د.م</button>
+          <button type="button" data-amount="100" class="preset-amount rounded-full border border-light-primary bg-light-surface-variant py-2 font-label text-label-md text-light-primary tabular-nums">100 د.م</button>
+          <button type="button" data-amount="250" class="preset-amount rounded-full border border-light-outline-variant bg-light-surface-container-low py-2 font-label text-label-md text-light-on-surface hover:bg-light-surface-variant tabular-nums">250 د.م</button>
+          <button type="button" data-amount="500" class="preset-amount rounded-full border border-light-outline-variant bg-light-surface-container-low py-2 font-label text-label-md text-light-on-surface hover:bg-light-surface-variant tabular-nums">500 د.م</button>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">أو أدخل مبلغاً مخصصاً (د.م)</span>
+          <input id="custom-amount-input" type="number" min="10" value="100" class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+        </label>
+
+        <div id="donate-success-msg" hidden class="rounded-md bg-success-container text-on-success-container p-3 flex items-center gap-2 font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span>جزاك الله خيراً! تم تسجيل مساهمتك بنجاح.</span>
+        </div>
+
+        <button id="confirm-donate-btn" type="button" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">تأكيد المساهمة الآن</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Result Photos Gallery Modal -->
+    <div id="gallery-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-light-on-surface/50">
+      <div class="w-full max-w-2xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-5" role="dialog" aria-modal="true" aria-labelledby="gallery-modal-title">
+        <div class="flex items-center justify-between gap-4">
+          <h3 id="gallery-modal-title" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">صور توثيق النتائج</h3>
+          <button id="close-gallery-btn" type="button" aria-label="إغلاق" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div id="gallery-photos-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Populated by inline script -->
+        </div>
+
+        <div class="flex items-center justify-between gap-3 pt-2 border-t border-light-outline-variant">
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">تُعرض الصور الموثقة لتعزيز الشفافية أمام المتبرعين.</span>
+          <button id="gallery-add-more-btn" type="button" class="inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-2 font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_a_photo</span>
+            <span data-design-text-token="label-md">رفع صور إضافية</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Upload Result Photos Modal -->
+    <div id="upload-result-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-light-on-surface/50">
+      <div class="w-full max-w-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-5" role="dialog" aria-modal="true" aria-labelledby="upload-modal-title">
+        <div class="flex items-center justify-between gap-4">
+          <h3 id="upload-modal-title" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">رفع صور نتائج المشروع للأرشيف</h3>
+          <button id="close-upload-btn" type="button" aria-label="إغلاق" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">اختر المشروع المنجز</span>
+          <select id="upload-project-select" class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            <option value="0">قافلة السلال الغذائية</option>
+            <option value="1">ترميم منازل الأسر المتعففة</option>
+            <option value="2">تجهيز الحقائب المدرسية للأيتام</option>
+          </select>
+        </label>
+
+        <label class="flex flex-col gap-2 rounded-lg border-2 border-dashed border-light-outline-variant bg-light-surface-container-low p-6 text-center cursor-pointer hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-md text-light-primary mx-auto" aria-hidden="true">cloud_upload</span>
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">اضغط لاختيار صور النتائج من جهازك</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">يدعم رفع عدة صور بصيغ JPG أو PNG</span>
+          <input id="upload-file-input" type="file" accept="image/*" multiple class="sr-only">
+        </label>
+
+        <div id="upload-preview-grid" class="grid grid-cols-3 gap-2" hidden></div>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">وصف النتيجة الموثقة</span>
+          <input id="upload-caption-input" type="text" placeholder="مثال: تسليم الدفعة النهائية للأسر المستفيدة" class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+        </label>
+
+        <div id="upload-success-msg" hidden class="rounded-md bg-success-container text-on-success-container p-3 flex items-center gap-2 font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span>تم نشر صور النتائج في سجل الشفافية بنجاح!</span>
+        </div>
+
+        <button id="publish-upload-btn" type="button" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">نشر الصور في الأرشيف</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="df7370ca1af7d60b===../../images/archive_food_baskets.jpg|||1201d01c7dd7bbc6===../../images/archive_home_renovation.jpg|||d10d04f91f7e7be9===../../images/archive_school_bags.jpg">
+    (function () {
+      var collected = 117000;
+      var target = 150000;
+      var totalRaised = 1482500;
+
+      var modal = document.getElementById('donate-modal');
+      var openBtn = document.getElementById('open-donate-btn');
+      var closeBtn = document.getElementById('close-donate-btn');
+      var confirmBtn = document.getElementById('confirm-donate-btn');
+      var amountInput = document.getElementById('custom-amount-input');
+      var successMsg = document.getElementById('donate-success-msg');
+      var presetBtns = document.querySelectorAll('.preset-amount');
+
+      var collectedEl = document.getElementById('campaign-collected');
+      var percentEl = document.getElementById('campaign-percent');
+      var progressBar = document.getElementById('campaign-progress-bar');
+      var totalRaisedEl = document.getElementById('stat-total-raised');
+
+      function formatNum(num) {
+        return num.toLocaleString('en-US') + ' د.م';
+      }
+
+      if (openBtn && modal && closeBtn && confirmBtn) {
+        openBtn.addEventListener('click', function () {
+          successMsg.hidden = true;
+          modal.hidden = false;
+        });
+
+        closeBtn.addEventListener('click', function () {
+          modal.hidden = true;
+        });
+      }
+
+      presetBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          amountInput.value = btn.getAttribute('data-amount');
+        });
+      });
+
+      confirmBtn.addEventListener('click', function () {
+        var val = parseInt(amountInput.value, 10);
+        if (!val || val <= 0) return;
+        collected += val;
+        totalRaised += val;
+        var pct = Math.min(100, Math.round((collected / target) * 100));
+        collectedEl.textContent = formatNum(collected);
+        percentEl.textContent = pct + '%';
+        progressBar.style.width = pct + '%';
+        totalRaisedEl.textContent = formatNum(totalRaised);
+        successMsg.hidden = false;
+      });
+
+      // Archive Result Photos Gallery & Upload (synced via localStorage)
+      var STORAGE_KEY = 'shabab_archive_photos_v1';
+      var archiveProjects = [
+        {
+          title: 'قافلة السلال الغذائية',
+          photos: [{ src: 'https://lh3.googleusercontent.com/aida/ALJJyrALGiiVlcIKY8wiBE6Vj-r53a-Kknt2YsVPyZFYscWsGJNztmbHk8tN84RaXxptjM1kBYdOLqIJDd1iQwX-ceXx7O4fbnjmAraEYkSo38HIqXc1lO_VE097BMVoOh7JpX8iWHf4_O2ILYDH8lNNmDRab1cExxpDTFl_Vyh1tTUcKGdJH2eB5a74o1sYiuxm7Lz15L9sb6rgO5riL9yZeEPpQDSwJxG6qMgczFkQPV7wjjMKM1e6KQnuKm1WUBo', caption: 'تجهيز ٤٥٠ سلة غذائية متكاملة قبل التوزيع' }]
+        },
+        {
+          title: 'ترميم منازل الأسر المتعففة',
+          photos: [{ src: 'https://lh3.googleusercontent.com/aida/ALJJyrCUdnKloh4c_F_WgRTX2eczbWPcGpEunB8gw3w5x0J37y8xJ0cCTD0Sbuq-vqPdffXcUlx8bO1sOVt57e9uz7QuRrwbfHi_vva9vGSJEOvRTGy4sM8xrzACmPZ8KvLvbZj2q6p8BWbsr3g8R9AH8qJh8foRShs7Vq_PHGCS8vXM41sC7eH1Ch-Jr1eFsYeIf1J7S1lW6n4VJm8j2HJMV2ADY24MT13GVBnXChu2geBBWKHI3zBB4FIG8CEW7bAItw', caption: 'نموذج لأحد المنازل بعد إتمام أعمال الصيانة والفرش' }]
+        },
+        {
+          title: 'تجهيز الحقائب المدرسية للأيتام',
+          photos: [{ src: 'https://lh3.googleusercontent.com/aida/ALJJyrDQ28i4CjM9uI2Eg0WwSWcIPtt9KmfRApwZNElfxp792V3iUVW7BJ1muLC0EoA3u-eKuBGozV90Z8ksrCsi_hCpnUOQCMUIJAXsJgPF7zBCWz1iIV3cUWbg4DZ3PnsFw6qwWYWCw6XCSJyRBmCEnGTN4JlU_AuDBTq5dXXrguL3JdtE8e91Q6_-JumZDdIU0wqpYwfSvdungb8hws5Al0nv7xibwnsMBmEUTXMEqR1iz2OW4aQP8BvrGeRiYg', caption: 'الحقائب واللوازم المدرسية جاهزة للتسليم للطلبة' }]
+        }
+      ];
+
+      try {
+        var saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          var parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length === archiveProjects.length) {
+            archiveProjects = parsed;
+          }
+        }
+      } catch (err) {}
+
+      function syncArchiveBadges() {
+        archiveProjects.forEach(function (proj, i) {
+          var countEl = document.querySelector('.gallery-count-' + i);
+          if (countEl) countEl.textContent = String(proj.photos.length);
+          var cardImg = document.getElementById('archive-img-' + i);
+          if (cardImg && proj.photos[0]) cardImg.src = proj.photos[0].src;
+        });
+      }
+      syncArchiveBadges();
+
+      var activeProjectIndex = 0;
+      var pendingDataUrls = [];
+
+      var galleryModal = document.getElementById('gallery-modal');
+      var galleryTitle = document.getElementById('gallery-modal-title');
+      var galleryGrid = document.getElementById('gallery-photos-grid');
+      var closeGalleryBtn = document.getElementById('close-gallery-btn');
+      var galleryAddMoreBtn = document.getElementById('gallery-add-more-btn');
+
+      var uploadModal = document.getElementById('upload-result-modal');
+      var openUploadBtn = document.getElementById('open-upload-result-btn');
+      var closeUploadBtn = document.getElementById('close-upload-btn');
+      var uploadProjectSelect = document.getElementById('upload-project-select');
+      var uploadFileInput = document.getElementById('upload-file-input');
+      var uploadPreviewGrid = document.getElementById('upload-preview-grid');
+      var uploadCaptionInput = document.getElementById('upload-caption-input');
+      var uploadSuccessMsg = document.getElementById('upload-success-msg');
+      var publishUploadBtn = document.getElementById('publish-upload-btn');
+
+      function renderGallery(idx) {
+        activeProjectIndex = idx;
+        var project = archiveProjects[idx];
+        galleryTitle.textContent = 'صور نتائج: ' + project.title;
+        galleryGrid.innerHTML = '';
+        project.photos.forEach(function (photo) {
+          var card = document.createElement('div');
+          card.className = 'rounded-lg border border-light-outline-variant bg-light-surface-container-low overflow-hidden flex flex-col';
+          card.innerHTML =
+            '<img src="' + photo.src + '" alt="' + photo.caption + '" class="w-full h-44 object-cover">' +
+            '<p class="p-3 font-body text-body-md text-light-on-surface-variant">' + photo.caption + '</p>';
+          galleryGrid.appendChild(card);
+        });
+      }
+
+      document.querySelectorAll('[data-open-gallery]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var idx = parseInt(btn.getAttribute('data-open-gallery'), 10);
+          renderGallery(idx);
+          galleryModal.hidden = false;
+        });
+      });
+
+      closeGalleryBtn.addEventListener('click', function () {
+        galleryModal.hidden = true;
+      });
+
+      galleryAddMoreBtn.addEventListener('click', function () {
+        galleryModal.hidden = true;
+        uploadProjectSelect.value = String(activeProjectIndex);
+        uploadSuccessMsg.hidden = true;
+        uploadModal.hidden = false;
+      });
+
+      openUploadBtn.addEventListener('click', function () {
+        uploadSuccessMsg.hidden = true;
+        uploadModal.hidden = false;
+      });
+
+      closeUploadBtn.addEventListener('click', function () {
+        uploadModal.hidden = true;
+      });
+
+      uploadFileInput.addEventListener('change', function (e) {
+        pendingDataUrls = [];
+        uploadPreviewGrid.innerHTML = '';
+        var files = Array.prototype.slice.call(e.target.files || []);
+        if (!files.length) {
+          uploadPreviewGrid.hidden = true;
+          return;
+        }
+        uploadPreviewGrid.hidden = false;
+        files.forEach(function (file) {
+          var reader = new FileReader();
+          reader.onload = function (ev) {
+            pendingDataUrls.push(ev.target.result);
+            var img = document.createElement('img');
+            img.src = ev.target.result;
+            img.alt = file.name;
+            img.className = 'w-full h-20 object-cover rounded-md border border-light-outline-variant';
+            uploadPreviewGrid.appendChild(img);
+          };
+          reader.readAsDataURL(file);
+        });
+      });
+
+      publishUploadBtn.addEventListener('click', function () {
+        var idx = parseInt(uploadProjectSelect.value, 10) || 0;
+        var caption = uploadCaptionInput.value.trim() || 'توثيق ميداني لنتائج المشروع';
+        if (pendingDataUrls.length === 0) return;
+
+        pendingDataUrls.forEach(function (src) {
+          archiveProjects[idx].photos.unshift({ src: src, caption: caption });
+        });
+
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(archiveProjects));
+        } catch (err) {}
+
+        syncArchiveBadges();
+
+        pendingDataUrls = [];
+        uploadFileInput.value = '';
+        uploadCaptionInput.value = '';
+        uploadPreviewGrid.innerHTML = '';
+        uploadPreviewGrid.hidden = true;
+        uploadSuccessMsg.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>
